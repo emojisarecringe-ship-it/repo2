@@ -1,0 +1,5 @@
+vesktop-bin
+vscodium-bin
+waybar-cava
+yay-git
+yay-git-debug
